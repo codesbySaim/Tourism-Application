@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/item_tours"
+        android:icon="@drawable/destination"
+        android:title="Home" />
+    <item
+        android:id="@+id/item_bookings"
+        android:icon="@drawable/weekly"
+        android:title="Bookings" />
+    <item
+        android:id="@+id/item_bookmarked"
+        android:icon="@drawable/bookmark"
+        android:title="Bookmarked" />
+    <item
+        android:id="@+id/item_profile"
+        android:icon="@drawable/baseline_person_24"
+        android:title="Profile" />
+</menu>

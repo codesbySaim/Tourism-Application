@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/home_navigation"
+    app:startDestination="@id/item_tours">
+    <fragment
+        android:id="@+id/item_tours"
+        android:name="com.saim.tourismapp.ui.fragments.ToursFragment"
+        android:label="ShopsFragment" />
+
+    <fragment
+        android:id="@+id/item_bookings"
+        android:name="com.saim.tourismapp.ui.fragments.BookingsFragment"
+        android:label="ShopsFragment" />
+
+    <fragment
+        android:id="@+id/item_bookmarked"
+        android:name="com.saim.tourismapp.ui.fragments.BookmarkedFragment"
+        android:label="OrdersFragment" />
+    <fragment
+        android:id="@+id/item_profile"
+        android:name="com.saim.tourismapp.ui.fragments.ProfileFragment"
+        android:label="ProfileFragment" />
+</navigation>

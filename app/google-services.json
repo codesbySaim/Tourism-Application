@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "881710635389",
+    "project_id": "tourism-app-785ef",
+    "storage_bucket": "tourism-app-785ef.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:881710635389:android:d7e8e74aac3a4f83041414",
+        "android_client_info": {
+          "package_name": "com.saim.tourismapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPzq6dve21Fu8EubIMYdj02GrW1HfTB20"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
